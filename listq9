@@ -1,0 +1,5 @@
+arr = list(map(int,input().split()))
+cube=[]
+for i in arr:
+    cube.append(i*i*i)
+print(cube)    

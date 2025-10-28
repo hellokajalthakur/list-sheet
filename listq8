@@ -1,0 +1,5 @@
+arr = list(map(int,input().split()))
+sqr=[]
+for i in arr:
+    sqr.append(i*i)
+print(sqr)    

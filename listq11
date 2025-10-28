@@ -1,0 +1,9 @@
+arr = list(map(int,input().split()))
+arr1 = list(map(int,input().split()))
+sum=[]
+if(len(arr)==len(arr1)):
+    for i in range(len(arr1)):
+        sum.append(arr[i]+arr1[i])
+    print(sum)
+else:
+    print("not sum")        
